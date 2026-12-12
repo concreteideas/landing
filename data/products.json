@@ -10,7 +10,8 @@
       "../product_images/AQ01/T01/AQ01-T01_2.jpg",
       "../product_images/AQ01/T01/AQ01-T01_3.jpg",
       "../product_images/AQ01/T01/AQ01-T01_4.jpg",
-      "../product_images/AQ01/T01/AQ01-T01_1.jpg"
+      "../product_images/AQ01/T01/AQ01-T01_1.jpg",
+      "../product_images/AQ01/AQ01_design.jpg"
     ],
     "description": "A bold, rounded planter with a generous organic form and subtly flared rim. Its substantial silhouette and rugged surface give it a strong architectural presence, making it well suited to landscapes, courtyards, terraces and contemporary outdoor spaces.",
     "materials": "Cast concrete with galvanized iron mesh and polyurethane sealed finish",
@@ -131,7 +132,7 @@
     "description": "A generously rounded planter with a broad, gently flared rim and a softly tapering base. Its bold silhouette and dark, tactile surface create a sculptural statement suited to contemporary landscapes, modern villas and sophisticated outdoor spaces.",
     "materials": "GFRC concrete",
     "dimensions": "Set of three, custom sizes",
-    "finishIds": ["T-05"],
+    "finishIds": [],
     "featured": false,
     "sizes": [
 
@@ -146,12 +147,12 @@
   },
   {
     "id": "cavallo-console",
-    "name": "Cavallo Console",
+    "name": "Sculpted Terra",
     "category": "Landscape",
     "images": [
       "../cimgs/cavallo.png"
     ],
-    "description": "A concrete console with softened edges, made for enduring interiors.",
+    "description": "A rounded planter with a softly tapered profile, gently curved shoulders and a subtly defined rim. Its balanced proportions and understated elegance make it suitable for contemporary interiors, landscaped courtyards, balconies and refined outdoor spaces.",
     "materials": "GFRC concrete, steel support",
     "dimensions": "W 1400 × D 400 × H 820 mm",
     "finishIds": ["S-02"],
@@ -168,12 +169,12 @@
   },
   {
     "id": "canon-pendant",
-    "name": "Canon ",
+    "name": "Heritage Cannon ",
     "category": "Landscape",
     "images": [
       "../cimgs/canon.jpg"
     ],
-    "description": "A precision-cast pendant that pools a warm, focused light over considered spaces.",
+    "description": "A sculptural cannon-inspired garden artefact featuring an elongated cylindrical barrel, detailed muzzle and subtly segmented body. Designed as a distinctive outdoor statement piece, it brings a sense of heritage, character and timeless appeal to landscaped gardens, courtyards and themed architectural spaces.",
     "materials": "Concrete shade, brass fitting",
     "dimensions": "Ø 240 × H 280 mm",
     "finishIds": ["S-02", "S-03"],

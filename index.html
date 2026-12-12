@@ -19,12 +19,8 @@
 
     <!-- Fonts Awesome -->
     <link rel="stylesheet" href="./css/all.min.css" />
-    <link
-      rel="preload"
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
-      as="style"
-    />
-
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
       href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Roboto:wght@400;500;700&display=swap"
       rel="stylesheet"
@@ -40,12 +36,6 @@
     <link rel="stylesheet" href="./css/main.css" />
   </head>
   <body data-bs-spy="scroll" data-bs-target="#navbar">
-    <!-- Loader -->
-    <div id="loader">
-      <div class="custom-loader"></div>
-    </div>
-    <div id="main-content" style="display: none"></div>
-
     <!-- Navbar -->
     <div data-site-header></div>
 
@@ -81,9 +71,12 @@
             <div class="col-lg-7 order-1 order-lg-2">
               <div class="home-img">
                 <img
-                  src="./imgs/trans2.png"
+                  src="./imgs/trans2-optimized.png"
                   alt="Home Image"
                   class="img-fluid"
+                  width="900"
+                  height="669"
+                  fetchpriority="high"
                 />
               </div>
             </div>
@@ -95,18 +88,18 @@
         <div class="rolling-gallery__viewport">
           <div class="rolling-gallery__track">
             <div class="rolling-gallery__set">
-              <figure><img src="./gallery/gall1.png" alt="Concrete Ideas gallery image 1" /></figure>
-              <figure><img src="./gallery/gall2.png" alt="Concrete Ideas gallery image 2" /></figure>
-              <figure><img src="./gallery/gall3.png" alt="Concrete Ideas gallery image 3" /></figure>
-              <figure><img src="./gallery/gall4.png" alt="Concrete Ideas gallery image 4" /></figure>
-              <figure><img src="./gallery/gall5.png" alt="Concrete Ideas gallery image 5" /></figure>
+              <figure><img src="./gallery/optimized/gall1.jpg" alt="Concrete Ideas gallery image 1" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall2.jpg" alt="Concrete Ideas gallery image 2" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall3.jpg" alt="Concrete Ideas gallery image 3" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall4.jpg" alt="Concrete Ideas gallery image 4" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall5.jpg" alt="Concrete Ideas gallery image 5" loading="lazy" decoding="async" /></figure>
             </div>
             <div class="rolling-gallery__set" aria-hidden="true">
-              <figure><img src="./gallery/gall1.png" alt="" /></figure>
-              <figure><img src="./gallery/gall2.png" alt="" /></figure>
-              <figure><img src="./gallery/gall3.png" alt="" /></figure>
-              <figure><img src="./gallery/gall4.png" alt="" /></figure>
-              <figure><img src="./gallery/gall5.png" alt="" /></figure>
+              <figure><img src="./gallery/optimized/gall1.jpg" alt="" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall2.jpg" alt="" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall3.jpg" alt="" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall4.jpg" alt="" loading="lazy" decoding="async" /></figure>
+              <figure><img src="./gallery/optimized/gall5.jpg" alt="" loading="lazy" decoding="async" /></figure>
             </div>
           </div>
         </div>
@@ -157,8 +150,9 @@
                 <div class="specialization-content position-relative">
                   <img
                     class="w-100"
-                    src="./cimgs/landscape1.png"
+                    src="./cimgs/optimized/landscape1.jpg"
                     alt="Specialization Cards"
+                    loading="lazy" decoding="async"
                   />
                   <a
                     href="./products/index.html?category=Landscape"
@@ -187,8 +181,9 @@
                 <div class="specialization-content position-relative">
                   <img
                     class="w-100"
-                    src="./cimgs/indoor2.png"
+                    src="./cimgs/optimized/indoor2.jpg"
                     alt="Specialization Cards"
+                    loading="lazy" decoding="async"
                   />
                   <a
                     href="#"
@@ -220,6 +215,7 @@
                     class="w-100"
                     src="./cimgs/bespoke.jpg"
                     alt="Specialization Cards"
+                    loading="lazy" decoding="async"
                   />
                   <a
                     href="#"
@@ -314,6 +310,7 @@
                       src="./cimgs/housename.jpg"
                       class="img-fluid"
                       alt="Design"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a><span class="text-uppercase">DESIGN</span></a
@@ -344,6 +341,7 @@
                       src="./cimgs/furniture.jpg"
                       class="img-fluid"
                       alt="Furniture"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a><span class="text-uppercase">FURNITURE</span></a>
@@ -372,6 +370,7 @@
                       src="./cimgs/fountain.jpg"
                       class="img-fluid"
                       alt="Furniture"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a><span class="text-uppercase">DECOR</span></a>
@@ -403,6 +402,7 @@
                       src="./cimgs/canon.jpg"
                       class="img-fluid"
                       alt="Furniture"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a><span class="text-uppercase">DECOR</span></a
@@ -432,6 +432,7 @@
                       src="./cimgs/concreteballs.jpg"
                       class="img-fluid"
                       alt="Furniture"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a href="#"><span class="text-uppercase">Decor</span></a>
@@ -460,6 +461,7 @@
                       src="./cimgs/boat.jpg"
                       class="img-fluid"
                       alt="Furniture"
+                      loading="lazy" decoding="async"
                     />
                     <div class="middle-div alt-font">
                       <a href="#"><span class="text-uppercase">Design</span></a>
