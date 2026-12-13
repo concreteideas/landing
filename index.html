@@ -42,68 +42,23 @@
     <main>
       <!-- Home section -->
       <header id="home" class="home" role="banner">
-        <div class="container px-5">
-          <div class="row align-items-center justify-content-between">
-            <div
-              class="col-lg-5 order-2 order-lg-1 home-content-wrapper text-sm-center text-md-start"
-            >
-              <div class="home-content">
-                <p class="text-uppercase text-main alt-font">
-                  Concrete objects for architecture and landscape
-                </p>
-                <h1
-                  class="text-sec-color text-capitalize fw-semibold pb-4 alt-font"
-                >
-                  Concrete forms for <span class="d-block">considered spaces</span>
-                </h1>
-              </div>
-              <div
-                class="home-link position-relative d-inline-flex align-items-center"
-              >
-                <a
-                  href="#collections"
-                  class="text-uppercase me-2 text-sec-color alt-font"
-                  >explore collections</a
-                >
-                <i class="fa-solid fa-arrow-right"></i>
-              </div>
+        <section class="home-gallery" data-home-gallery aria-label="Concrete Ideas in considered spaces">
+          <figure class="home-gallery__stage">
+            <img class="home-gallery__image is-active" data-gallery-main src="./gallery/optimized/hero-wide-01.jpg" alt="Planted concrete planter at a modern villa entry" width="1672" height="941" fetchpriority="high" decoding="async" />
+            <div class="home__content">
+              <p class="home__eyebrow">Concrete objects for architecture and landscape</p>
+              <h1>Concrete forms for considered spaces</h1>
+              <p class="home__copy">Honest materials. Thoughtful design. Crafted for enduring spaces.</p>
+              <a href="#collections" class="home__link">Explore collections <span aria-hidden="true">→</span></a>
             </div>
-            <div class="col-lg-7 order-1 order-lg-2">
-              <div class="home-img">
-                <img
-                  src="./imgs/trans2-optimized.png"
-                  alt="Home Image"
-                  class="img-fluid"
-                  width="900"
-                  height="669"
-                  fetchpriority="high"
-                />
-              </div>
+            <figcaption><span data-gallery-caption>Villa entry</span><span data-gallery-count aria-live="off">01 / 08</span></figcaption>
+            <div class="home-gallery__controls">
+              <button type="button" data-gallery-prev aria-label="Previous gallery image">&#8592;</button>
+              <button type="button" data-gallery-next aria-label="Next gallery image">&#8594;</button>
             </div>
-          </div>
-        </div>
+          </figure>
+        </section>
       </header>
-
-      <section class="rolling-gallery" aria-label="Concrete Ideas gallery">
-        <div class="rolling-gallery__viewport">
-          <div class="rolling-gallery__track">
-            <div class="rolling-gallery__set">
-              <figure><img src="./gallery/optimized/gall1.jpg" alt="Concrete Ideas gallery image 1" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall2.jpg" alt="Concrete Ideas gallery image 2" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall3.jpg" alt="Concrete Ideas gallery image 3" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall4.jpg" alt="Concrete Ideas gallery image 4" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall5.jpg" alt="Concrete Ideas gallery image 5" loading="lazy" decoding="async" /></figure>
-            </div>
-            <div class="rolling-gallery__set" aria-hidden="true">
-              <figure><img src="./gallery/optimized/gall1.jpg" alt="" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall2.jpg" alt="" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall3.jpg" alt="" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall4.jpg" alt="" loading="lazy" decoding="async" /></figure>
-              <figure><img src="./gallery/optimized/gall5.jpg" alt="" loading="lazy" decoding="async" /></figure>
-            </div>
-          </div>
-        </div>
-      </section>
 
       <!-- About section -->
       <section class="about section-padding" id="about">
@@ -186,7 +141,7 @@
                     loading="lazy" decoding="async"
                   />
                   <a
-                    href="#"
+                    href="./products/index.html?category=Indoor"
                     class="border border-2 text-white border-white d-flex position-absolute align-items-center justify-content-center"
                     ><i class="fa-solid fa-angle-right"></i
                   ></a>
@@ -218,7 +173,7 @@
                     loading="lazy" decoding="async"
                   />
                   <a
-                    href="#"
+                    href="./contact/index.html"
                     class="border border-2 text-white border-white d-flex position-absolute align-items-center justify-content-center"
                     ><i class="fa-solid fa-angle-right"></i
                   ></a>
@@ -235,7 +190,7 @@
                   <p class="fs-6">
                     Site-specific concrete elements developed with your team around form, finish, scale, and installation requirements.
                   </p>
-                  <a class="btn secondary-btn" href="./index.html#bespoke">view more</a>
+                  <a class="btn secondary-btn" href="./contact/index.html">view more</a>
                 </div>
               </div>
             </div>
@@ -257,7 +212,7 @@
           <div
             class="gallery-button d-flex justify-content-center align-items-center"
           >
-            <a class="btn secondary-btn" href="./products/index.html">View all products</a>
+            <a class="btn secondary-btn" href="./products/index.html?category=Landscape">View all products</a>
           </div>
 
         </div>
@@ -284,204 +239,8 @@
           <div
             class="gallery-button d-flex justify-content-center align-items-center"
           >
-            <a class="btn secondary-btn" href="./products/index.html">View all products</a>
+            <a class="btn secondary-btn" href="./products/index.html?category=Indoor">View all products</a>
           </div>
-        </div>
-      </section>
-
-      <!-- Bespoke Creations -->
-      <section class="home-decor section-padding" id="bespoke">
-        <div class="container py-5 px-5">
-          <div class="row justify-content-center">
-            <div class="main-title text-center mb-5">
-              <p class="section-title text-medium">Bespoke collaboration</p>
-              <h2 class="fw-semibold">Developed for your brief</h2>
-            </div>
-          </div>
-
-          <div class="row d-flex justify-content-evenly g-4 section-padding">
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/housename.jpg"
-                      class="img-fluid"
-                      alt="Design"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a><span class="text-uppercase">DESIGN</span></a
-                      >
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a 
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        House Name Plate
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/furniture.jpg"
-                      class="img-fluid"
-                      alt="Furniture"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a><span class="text-uppercase">FURNITURE</span></a>
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a 
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        Garden Furniture
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/fountain.jpg"
-                      class="img-fluid"
-                      alt="Furniture"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a><span class="text-uppercase">DECOR</span></a>
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a href="#"
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        Outdoor Water Fountain
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-
-          <div class="row d-flex justify-content-evenly g-4">
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/canon.jpg"
-                      class="img-fluid"
-                      alt="Furniture"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a><span class="text-uppercase">DECOR</span></a
-                      >
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a 
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        Landscape Decor Elements
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/concreteballs.jpg"
-                      class="img-fluid"
-                      alt="Furniture"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a href="#"><span class="text-uppercase">Decor</span></a>
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a 
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        Landscape Decor Elements
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-            <div class="col-lg-4 col-md-6 col-12">
-              <div
-                class="home-decor-content d-flex pb-4 pb-lg-0 justify-content-center gap-5"
-              >
-                <div class="card h-100">
-                  <div class="middle-img position-relative">
-                    <img
-                      src="./cimgs/boat.jpg"
-                      class="img-fluid"
-                      alt="Furniture"
-                      loading="lazy" decoding="async"
-                    />
-                    <div class="middle-div alt-font">
-                      <a href="#"><span class="text-uppercase">Design</span></a>
-                    </div>
-                  </div>
-                  <div class="card-body my-3">
-                    <a 
-                      ><h5 class="card-title text-sec-color d-block alt-font">
-                        Landscape Decor Elements
-                      </h5></a
-                    >
-                    <p>
-                      Project-led concrete development for architects, landscape designers, and specialist consultants.
-                    </p>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-          
         </div>
       </section>
 
@@ -490,6 +249,6 @@
     </main>
     <script src="./js/bootstrap.bundle.min.js"></script><script src="./js/ui.js"></script><script src="./js/enquiry-cart.js"></script>
     <script src="./js/data.js"></script>
-    <script src="./js/main.js" defer></script>
+    <script src="./js/main.js" defer></script><script src="./js/home-gallery.js" defer></script>
   </body>
 </html>
