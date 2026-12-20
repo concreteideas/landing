@@ -190,6 +190,10 @@ Elegant typography.
 
 Minimal UI.
 
+## Logo Usage Rule
+
+Always use an original logo asset from `landing/brand` when a logo is included in any content or design. Do not recreate, typeset, approximate, or generate the logo as text or artwork. Preserve the original logo proportions and colors unless an existing logo variant in `landing/brand` is used.
+
 ---
 
 # Photography Style
